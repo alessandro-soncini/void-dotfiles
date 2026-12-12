@@ -1,6 +1,6 @@
 [window]
 
-padding = { x = 2, y = 2 }
+padding = { x = 1, y = 1 }
 opacity = 0.8
 
 [scrolling]
@@ -9,20 +9,17 @@ multiplier = 1
 
 [font]
 
-normal = { family="Hack", style="Regular" }
-
-bold = { family="Hack", style="Bold" }
-
-italic = { family="Hack", style="Italic" }
-
-bold_italic = { family="Hack", style="Bold Italic" }
-
+normal = { family = "Hack", style = "Regular" }
+bold = { family = "Hack", style = "Bold" }
+italic = { family = "Hack", style = "Italic" }
+bold_italic = { family = "Hack", style = "Bold Italic" }
 size = 12
 
 [colors]
 
-[colors.primary]
+transparent_background_colors = true
 
+[colors.primary]
 foreground = "#ffffff"
 background = "#000000"
 
